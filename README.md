@@ -10,7 +10,7 @@
 
 > *"The best way to predict the future is to invent it."* - Alan Kay
 
-**My name is Sagnik Ghosh**, currently in my 4th year pursuing my passion for Artificial Intelligence and Machine Learning. I'm dedicated to building intelligent systems that solve real-world problems, with expertise spanning from cloud infrastructure to deep learning models.
+**My name is Sagnik Ghosh**, an Electronics & Computer Science graduate pursuing my passion for Artificial Intelligence and Machine Learning. I'm dedicated to building intelligent systems that solve real-world problems, with expertise spanning from cloud infrastructure to deep learning models.
 
 - 🔭 I'm currently working on **AI/ML projects**
 - 🌱 I'm currently learning **Advanced Deep Learning & LLMs**
