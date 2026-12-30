@@ -91,7 +91,7 @@
 </p>
 
 <div align="left">
-  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="100" alt="Database parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="300" alt="Database parrot" />
 </div>
 
 ### 🌐 APIs, Web & Testing
@@ -105,6 +105,19 @@
 
 <div align="right">
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/72903324-cf57-4e90-80a6-ed3c9734e0ed" width="300" alt="Web development animation" />
+</div>
+
+### ⚙️ MLOps & Data Pipelines
+
+<p>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC" />
+  <img src="https://img.shields.io/badge/DagsHub-20B2AA?style=for-the-badge" alt="DagsHub" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+</p>
+
+<div align="left">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/f5384ba2-bf78-4be4-94be-4559c1827245" width="300" alt="Data pipeline animation" />
 </div>
 
 </div>
