@@ -39,7 +39,6 @@
 <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
 <img src="https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
 <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/CrewAI-7B61FF?style=for-the-badge&logoColor=white" alt="CrewAI" />
 </p>
@@ -61,6 +60,7 @@
   <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
   <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
   <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385b7ca7d2.gif" width="100">
+  
 </div>
 
 ### ☁️ Cloud & DevOps
@@ -90,6 +90,10 @@
 <img src="https://img.shields.io/badge/Astra%20DB-3A48E0?style=for-the-badge&logo=datastax&logoColor=white" alt="Astra DB" />
 </p>
 
+<div align="left">
+  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="100" alt="Database parrot" />
+</div>
+
 ### 🌐 APIs, Web & Testing
 <p align="left">
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />  
@@ -98,6 +102,10 @@
 <img src="https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
+
+<div align="right">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/72903324-cf57-4e90-80a6-ed3c9734e0ed" width="300" alt="Web development animation" />
+</div>
 
 </div>
 
@@ -108,70 +116,51 @@
 > *"Code is like humor. When you have to explain it, it's bad."* - Cory House
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sagnik-ghosh&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sagnik-ghosh&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/Contributions%20(past%20year)-114-2196F3?style=for-the-badge&logo=github" alt="114 contributions in the past year" />
+  <img src="https://img.shields.io/badge/Longest%20December%20streak-3%20days-7B61FF?style=for-the-badge" alt="Longest December streak: 3 days" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java Badge"/>
-  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge"/>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="400">
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="400" alt="Coding animation" />
 </div>
 
 ---
 
 ## 🎯 Current Focus
 
-> *"The future belongs to those who learn more skills and combine them in creative ways."* - Robert Greene
-
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔬 Research & Learning
-- 🧪 Exploring advanced ML architectures
-- 🤖 LLM applications & fine-tuning  
-- 👁️ Computer Vision innovations
-- ⚡ Neural Network optimization
-- 📊 MLOps & model deployment
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="200">
-</div>
+### 🌱 Learning & Growing
+- 📚 Learning new technologies
+- 🛠️ Developing new skills
+- 🧠 Deepening my AI/ML knowledge
+- 🧪 Practising through hands-on projects
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Building Projects
-- 🏗️ Developing scalable AI solutions
-- ☁️ Cloud-native ML deployments
-- 🔄 MLOps & automation pipelines
-- 🌍 Real-world problem solving
-- 🤝 Open source contributions
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="200">
-</div>
+### 🚀 Looking Ahead
+- 🔓 Unlocking new opportunities
+- 💼 Landing a job in AI/ML
+- 🤝 Contributing to open source
+- 🌐 Connecting and collaborating with others
 
 </td>
 </tr>
 </table>
-
----
 
 ## 🏆 GitHub Trophies
 
 > *"Success is not final, failure is not fatal: it is the courage to continue that counts."* - Winston Churchill
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sagnik-ghosh&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=sagnik7081&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
 </div>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="500">
+  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="500" alt="Developer at work animation" />
 </div>
 
 ---
@@ -180,18 +169,40 @@
 
 > *"The best time to plant a tree was 20 years ago. The second best time is now."* - Chinese Proverb
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏗️ ArchAItect</h3>
+      <p align="center">🚀 An AI-powered web platform to design, analyze, version, score, and improve system architectures automatically from project requirements.</p>
+      <p align="center">
+        <a href="https://github.com/sagnik7081/ArchAItect">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View ArchAItect" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/github/languages/top/sagnik7081/ArchAItect?style=flat-square" alt="Top language" />
+        <img src="https://img.shields.io/github/stars/sagnik7081/ArchAItect?style=flat-square" alt="Stars" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🍔 Twiggy Genie</h3>
+      <p align="center">🚀 AI-powered conversational food ordering platform using LangGraph, MCP, FastAPI and PostgreSQL.</p>
+      <p align="center">
+        <a href="https://github.com/sagnik7081/Twiggy-Genie">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Twiggy Genie" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/github/languages/top/sagnik7081/Twiggy-Genie?style=flat-square" alt="Top language" />
+        <img src="https://img.shields.io/github/stars/sagnik7081/Twiggy-Genie?style=flat-square" alt="Stars" />
+      </p>
+    </td>
+  </tr>
+</table>
+
 <div align="center">
-
-[![LangChain AI Chatbot](https://github-readme-stats.vercel.app/api/pin/?username=sagnik7081&repo=LangChain_Powered_AI_Chatbot_Web_Search&theme=tokyonight)](https://github.com/sagnik7081/LangChain_Powered_AI_Chatbot_Web_Search)
-[![Centralized Medical Record](https://github-readme-stats.vercel.app/api/pin/?username=sagnik7081&repo=Centralized_Medical_Record&theme=tokyonight)](https://github.com/sagnik7081/Centralized_Medical_Record)
-
-
+  <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="400" alt="Developer workspace animation" />
 </div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="400">
-</div>
-
 ---
 
 
@@ -215,7 +226,7 @@
   
 > *"The journey of a thousand miles begins with one step."* - Lao Tzu
 
-**⭐ From [sagnik-ghosh](https://github.com/sagnik7081) with ❤️ 🚀**
+**⭐ From [Sagnik Ghosh](https://github.com/sagnik7081) with ❤️ 🚀**
   
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
 
