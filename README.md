@@ -91,7 +91,7 @@
 </p>
 
 <div align="left">
-  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="300" alt="Database parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" width="200" alt="Database parrot" />
 </div>
 
 ### 🌐 APIs, Web & Testing
