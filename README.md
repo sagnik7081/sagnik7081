@@ -163,15 +163,6 @@
 </td>
 </tr>
 </table>
-
-## 🏆 GitHub Trophies
-
-> *"Success is not final, failure is not fatal: it is the courage to continue that counts."* - Winston Churchill
-
-<div align="center">
-  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=sagnik7081&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</div>
-
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="500" alt="Developer at work animation" />
 </div>
