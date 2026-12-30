@@ -141,9 +141,10 @@
 
 ## 🎯 Current Focus
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
 ### 🌱 Learning & Growing
 - 📚 Learning new technologies
@@ -152,7 +153,7 @@
 - 🧪 Practising through hands-on projects
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
 ### 🚀 Looking Ahead
 - 🔓 Unlocking new opportunities
@@ -163,6 +164,8 @@
 </td>
 </tr>
 </table>
+</div>
+
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="500" alt="Developer at work animation" />
 </div>
